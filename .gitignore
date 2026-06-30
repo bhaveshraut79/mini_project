@@ -1,0 +1,87 @@
+# Node Modules
+node_modules/
+**/node_modules/
+
+# Environment Variables (Secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+!.env.example
+
+# Database Config Files
+database.json
+dbconfig.json
+config.json
+
+# Build Files
+dist/
+build/
+.next/
+out/
+frontend/dist/
+frontend/build/
+
+# Vite
+.vite/
+
+# Log Files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage Reports
+coverage/
+.nyc_output/
+
+# Cache Files
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Runtime Files
+*.pid
+*.seed
+*.pid.lock
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains IDE
+.idea/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Database Backups
+*.sql
+*.dump
+*.bak
+
+# Uploads
+uploads/
+public/uploads/
+
+# Certificates & Keys
+*.pem
+*.key
+*.crt
+*.p12
+
+# Package Lock Files (Optional)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
